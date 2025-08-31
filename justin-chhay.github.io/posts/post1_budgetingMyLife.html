@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budgeting My Life - Justin Chhay</title>
+    <link rel="stylesheet" href="../styles-new.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="../music.html" class="nav-link">Music</a>
+            <a href="../blog.html" class="nav-link">Blog</a>
+            <a href="../resume.pdf" class="nav-link" target="_blank">Resume</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Back Link -->
+            <div class="back-link">
+                <a href="../blog.html">← Back to Blog</a>
+            </div>
+
+            <!-- Article -->
+            <article class="blog-post-full">
+                <header class="post-header">
+                    <h1>Budgeting My Life</h1>
+                    <div class="post-meta">
+                        <span class="date">August 27, 2025</span>
+                        <span class="separator">•</span>
+                        <span class="read-time">8 min read</span>
+                    </div>
+                </header>
+
+                <div class="post-content">
+                    <p>As React applications grow in complexity, maintaining a clean, scalable architecture becomes crucial for long-term success. In this post, I'll share some best practices I've learned for building React applications that can scale with your team and business needs.</p>
+
+                    <h2>1. Project Structure</h2>
+                    <p>A well-organized project structure is the foundation of a scalable React application. Here's a structure that has worked well for me:</p>
+
+                    <pre><code>src/
+  components/
+    ui/           # Reusable UI components
+    layout/       # Layout components
+    forms/        # Form components
+  features/       # Feature-based organization
+    auth/
+    dashboard/
+    profile/
+  hooks/          # Custom hooks
+  utils/          # Utility functions
+  services/       # API services
+  store/          # State management
+  types/          # TypeScript types</code></pre>
+
+                    <h2>2. Component Design Principles</h2>
+                    <p>When building components, I follow these principles:</p>
+
+                    <h3>Single Responsibility</h3>
+                    <p>Each component should have one clear responsibility. If a component is doing too much, consider breaking it down into smaller components.</p>
+
+                    <h3>Composition over Inheritance</h3>
+                    <p>React's component composition model is powerful. Use it to create flexible, reusable components.</p>
+
+                    <h2>3. State Management</h2>
+                    <p>For state management, consider the complexity of your application:</p>
+                    <ul>
+                        <li><strong>Local State:</strong> Use useState for simple component state</li>
+                        <li><strong>Context:</strong> Great for theme, auth, and other app-wide state</li>
+                        <li><strong>Redux/Zustand:</strong> For complex global state management</li>
+                    </ul>
+
+                    <h2>4. Performance Optimization</h2>
+                    <p>As your app grows, performance becomes critical:</p>
+                    <ul>
+                        <li>Use React.memo for expensive components</li>
+                        <li>Implement code splitting with React.lazy</li>
+                        <li>Optimize bundle size with proper tree shaking</li>
+                        <li>Use performance profiling tools</li>
+                    </ul>
+
+                    <h2>5. Testing Strategy</h2>
+                    <p>A solid testing strategy is essential for scalable applications:</p>
+                    <ul>
+                        <li>Unit tests for utility functions and hooks</li>
+                        <li>Component tests with React Testing Library</li>
+                        <li>Integration tests for critical user flows</li>
+                        <li>End-to-end tests for key features</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>Building scalable React applications requires careful planning and adherence to best practices. Focus on clean architecture, proper state management, and good testing practices. Remember, the goal is to build applications that can grow with your needs while maintaining code quality and developer experience.</p>
+
+                    <p>What are your favorite patterns for building scalable React apps? I'd love to hear your thoughts and experiences.</p>
+                </div>
+            </article>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Justin Chhay. Credit to @lei_qii for art</p>
+        </footer>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <button id="darkModeToggle" class="floating-btn dark-mode-btn" title="Toggle Dark Mode">
+            🌙
+        </button>
+        <button id="backToTop" class="floating-btn back-to-top-btn" title="Back to Top">
+            ↑
+        </button>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>

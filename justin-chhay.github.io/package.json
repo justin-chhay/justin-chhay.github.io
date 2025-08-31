@@ -1,0 +1,46 @@
+{
+  "name": "justin-chhay-portfolio",
+  "version": "1.0.0",
+  "description": "A modern developer portfolio and blog website with custom cursor, dark/light mode, and New York Times-inspired design",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Ready for deployment to GitHub Pages or any static hosting'"
+  },
+  "keywords": [
+    "portfolio",
+    "blog",
+    "developer",
+    "responsive",
+    "dark-mode",
+    "custom-cursor",
+    "modern-design",
+    "vanilla-javascript",
+    "css-grid",
+    "new-york-times-style"
+  ],
+  "author": "Justin Chhay",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/justin-chhay/justin-chhay.github.io.git"
+  },
+  "homepage": "https://justin-chhay.github.io",
+  "bugs": {
+    "url": "https://github.com/justin-chhay/justin-chhay.github.io/issues"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
