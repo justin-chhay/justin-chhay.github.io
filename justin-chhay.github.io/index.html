@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
     <!-- Navigation -->
@@ -29,8 +30,10 @@
                 <!-- Profile Section -->
                 <div class="profile">
                     <div class="profile-image">
-                        <div class="image-placeholder"><img src="./assets/shark music.jpg" alt="Justin Chhay"></div>
-                        <div class="image-placeholder"><img src="./assets/shark music.jpg" alt="Justin Chhay"></div>
+                        <div class="image-placeholder">
+                            <img src="./assets/shark music.jpg" alt="Justin Chhay" class="active">
+                            <img src="./assets/JustinC_LI.jpg" alt="Justin Chhay">
+                        </div>
                     </div>
 
                     <h1># Justin Chhay</h1>
@@ -42,7 +45,9 @@
                         Wealthsimple this fall as a Software Engineer Intern, working on a product my family and friends use.
                         <br>
 
-                        I'm looking to dive deeper into distributed systems, low-level languages, and cloud computing through my studies and future internships.
+                        I'm looking to dive deeper into distributed systems, low-level languages, and cloud computing through my studies and future work.
+                        <br>
+                        Outside of coding and school, I love dragonboat/water sports, soccer, playing guitar and trying new foods and activities! Feel free to reach out to chat over my <a href="https://www.linkedin.com/in/justin-chhay/" target="_blank">Linkedin</a> or email
                     </p>
                 </div>
 
@@ -50,7 +55,7 @@
                 <section class="experience">
                     <h2>Work Experience</h2>
                     
-                    <div class="job">
+                    <div class="job" onclick="toggleJobDescription(this)">
                         <div class="job-header">
                             <div class="job-title-with-logo">
                                 <div class="company-logo">
@@ -62,14 +67,25 @@
                                 </div>
                             </div>
                             <span class="date">Sep. 2025 - Present</span>
+                            <span class="job-expand-icon">›</span>
+                        </div>
+                        <div class="job-description">
+                            <p>Incoming Fall 2025!</p>
+                            <div class="job-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Ruby</span>
+                                <span class="tech-tag">GQL</span>
+                                <span class="tech-tag">AWS</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="job">
+                    <div class="job" onclick="toggleJobDescription(this)">
                         <div class="job-header">
                             <div class="job-title-with-logo">
                                 <div class="company-logo">
-                                    <img src="https://logo.clearbit.com/relayfi.com" alt="Wealthsimple" onerror="this.style.display='none'">
+                                    <img src="https://logo.clearbit.com/relayfi.com" alt="Relay" onerror="this.style.display='none'">
                                 </div>
                                 <div class="job-info">
                                     <h3>Full Stack Developer Intern</h3>
@@ -77,14 +93,25 @@
                                 </div>
                             </div>
                             <span class="date">Jan. 2025 - Apr. 2025</span>
+                            <span class="job-expand-icon">›</span>
+                        </div>
+                        <div class="job-description">
+                            <p>Worked on the Growth team at Relay, building SMB banking solutions for business owners around North America</p>
+                            <div class="job-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">DataDog</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="job">
+                    <div class="job" onclick="toggleJobDescription(this)">
                         <div class="job-header">
                             <div class="job-title-with-logo">
                                 <div class="company-logo">
-                                    <img src="https://logo.clearbit.com/elbe.ai" alt="Wealthsimple" onerror="this.style.display='none'">
+                                    <img src="https://logo.clearbit.com/elbe.ai" alt="Elbe AI" onerror="this.style.display='none'">
                                 </div>
                                 <div class="job-info">
                                     <h3>Full Stack Developer Intern</h3>
@@ -92,14 +119,23 @@
                                 </div>
                             </div>
                             <span class="date">May 2024 - Aug. 2024</span>
+                            <span class="job-expand-icon">›</span>
+                        </div>
+                        <div class="job-description">
+                            <p>Worked on a legal M&A copilot project, developing features to assist with due diligence and document review</p>
+                            <div class="job-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Figma</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="job">
+                    <div class="job" onclick="toggleJobDescription(this)">
                         <div class="job-header">
                             <div class="job-title-with-logo">
                                 <div class="company-logo">
-                                    <img src="https://logo.clearbit.com/cineplex.com" alt="Wealthsimple" onerror="this.style.display='none'">
+                                    <img src="https://logo.clearbit.com/cineplex.com" alt="Cineplex" onerror="this.style.display='none'">
                                 </div>
                                 <div class="job-info">
                                     <h3>Software Developer Intern</h3>
@@ -107,14 +143,25 @@
                                 </div>
                             </div>
                             <span class="date">Sep. 2023 - Dec. 2023</span>
+                            <span class="job-expand-icon">›</span>
+                        </div>
+                        <div class="job-description">
+                            <p>Worked on various Cineplex internal and external tools including the Giftcards website and an internal Media advertising tool</p>
+                            <div class="job-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">YAML</span>
+                                <span class="tech-tag">C#</span>
+                                <span class="tech-tag">.NET</span>
+                                <span class="tech-tag">MSSQL</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="job">
+                    <div class="job" onclick="toggleJobDescription(this)">
                         <div class="job-header">
                             <div class="job-title-with-logo">
                                 <div class="company-logo">
-                                    <img src="https://logo.clearbit.com/texadasoftware.com" alt="Wealthsimple" onerror="this.style.display='none'">
+                                    <img src="https://logo.clearbit.com/texadasoftware.com" alt="Texada" onerror="this.style.display='none'">
                                 </div>
                                 <div class="job-info">
                                     <h3>Software Developer Intern</h3>
@@ -122,14 +169,23 @@
                                 </div>
                             </div>
                             <span class="date">Jan. 2023 - Apr. 2023</span>
+                            <span class="job-expand-icon">›</span>
+                        </div>
+                        <div class="job-description">
+                            <p>Worked on the SE team building enterprise software solutions</p>
+                            <div class="job-tech">
+                                <span class="tech-tag">C#</span>
+                                <span class="tech-tag">ASP.NET</span>
+                                <span class="tech-tag">SQL Server</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="job">
+                    <div class="job" onclick="toggleJobDescription(this)">
                         <div class="job-header">
                             <div class="job-title-with-logo">
                                 <div class="company-logo">
-                                    <img src="https://logo.clearbit.com/texadasoftware.com" alt="Wealthsimple" onerror="this.style.display='none'">
+                                    <img src="https://logo.clearbit.com/texadasoftware.com" alt="Texada" onerror="this.style.display='none'">
                                 </div>
                                 <div class="job-info">
                                     <h3>Software QA Intern</h3>
@@ -137,6 +193,16 @@
                                 </div>
                             </div>
                             <span class="date">May 2022 - Aug. 2022</span>
+                            <span class="job-expand-icon">›</span>
+                        </div>
+                        <div class="job-description">
+                            <p>Worked on the Quality Assurance team testing enterprise applications</p>
+                            <div class="job-tech">
+                                <span class="tech-tag">Selenium</span>
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Postman</span>
+                                <span class="tech-tag">Software Testing</span>
+                            </div>
                         </div>
                     </div>
 
@@ -149,32 +215,47 @@
                     <h2>Projects</h2>
                     <div class="projects-grid">
                         <div class="project-item">
-                            <h3>SpotiGuesssr</h3>
-                            <p>A responsive portfolio website built with HTML, CSS, and JavaScript featuring dark mode, smooth animations, and clean typography inspired by Notion's design.</p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML/CSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Responsive Design</span>
+                            <div class="project-header">
+                                <h3>SpotiGuessr</h3>
                             </div>
-                        </div>
-                        
-                        <div class="project-item">
-                            <h3>Coronavirus Statistics Bot</h3>
-                            <p>A web application that generates chord progressions based on mood and musical key. Combines music theory algorithms with an intuitive user interface.</p>
+                            <a href="https://github.com/justin-chhay/SpotiGuessr" class="project-github-image" title="View on GitHub" target="_blank">
+                                🎵
+                            </a>
+                            <p>A music guessing game where players guess songs from short audio clips. Built with ReactJS and integrates with Spotify API for user music data.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">React</span>
                                 <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Music Theory</span>
+                                <span class="tech-tag">Spotify API</span>
                             </div>
                         </div>
                         
                         <div class="project-item">
-                            <h3>Block Dash</h3>
-                            <p>A personal productivity app for tracking daily guitar practice sessions with progress visualization and goal setting features.</p>
+                            <div class="project-header">
+                                <h3>COVID-19 Statistics Bot</h3>
+                            </div>
+                            <a href="https://github.com/justin-chhay/covid-tracker-discordbot" class="project-github-image" title="View on GitHub" target="_blank">
+                                🦠
+                            </a>
+                            <p>A Discord bot that provides real-time COVID-19 statistics and data visualization. Features automated data fetching for tracking pandemic trends.</p>
                             <div class="project-tech">
-                                <span class="tech-tag">Node.js</span>
-                                <span class="tech-tag">MongoDB</span>
-                                <span class="tech-tag">Express.js</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Discord API</span>
+                                <span class="tech-tag">Data Visualization</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-item">
+                            <div class="project-header">
+                                <h3>Block Dash</h3>
+                            </div>
+                            <a href="https://github.com/justin-chhay/Block-Run" class="project-github-image" title="View on GitHub" target="_blank">
+                                🎮
+                            </a>
+                            <p>A fast-paced 3D platformer game built with Unity. My first try at making a videogame with Unity, I'd like to get better at game dev.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Unity</span>
+                                <span class="tech-tag">C#</span>
+                                <span class="tech-tag">Game Development</span>
                             </div>
                         </div>
                     </div>
@@ -197,78 +278,16 @@
             <!-- Music Content -->
             <div id="music-content" class="tab-content">
                 <div class="page-header">
-                    <h1># Music & Hobbies</h1>
-                    <p>Beyond coding, I explore creativity through music and various interests</p>
+                    <h1># Music</h1>
+                    <p>I like guitar :D I want to get better at improvisation</p>
+                </div>
+                <!-- Guitar Progress -->
+                <div class="guitar-progress">
+                    <h2>Guitar videos here
                 </div>
 
-                <!-- Guitar Progress -->
-                <section class="guitar-section">
-                    <h2>Guitar Journey</h2>
-                    <div class="progress-entry">
-                        <h3>Current Focus</h3>
-                        <p><strong>August 2025:</strong> Working on fingerpicking patterns and classical pieces. Currently practicing "Blackbird" by The Beatles and exploring Travis picking technique.</p>
-                    </div>
-                    
-                    <div class="progress-entry">
-                        <h3>Recent Milestones</h3>
-                        <ul>
-                            <li><strong>July 2025:</strong> Mastered barre chords - can now play F major cleanly!</li>
-                            <li><strong>June 2025:</strong> Completed my first full song performance of "Wonderwall"</li>
-                            <li><strong>May 2025:</strong> Started learning music theory - understanding chord progressions</li>
-                            <li><strong>April 2025:</strong> Picked up guitar again after a long break</li>
-                        </ul>
-                    </div>
 
-                    <div class="progress-entry">
-                        <h3>Goals</h3>
-                        <ul>
-                            <li>Learn to play "Stairway to Heaven" by Led Zeppelin</li>
-                            <li>Write and record my own original song</li>
-                            <li>Master alternate picking technique</li>
-                            <li>Join a local music group or band</li>
-                        </ul>
-                    </div>
-                </section>
 
-                <!-- Other Hobbies -->
-                <section class="hobbies-section">
-                    <h2>Other Interests</h2>
-                    
-                    <div class="hobby">
-                        <h3>Photography</h3>
-                        <p>Capturing moments and exploring the world through different lenses. I enjoy street photography and nature shots, especially during golden hour.</p>
-                    </div>
-
-                    <div class="hobby">
-                        <h3>Reading</h3>
-                        <p>Currently reading technical books on software architecture, but I also enjoy science fiction novels. Recently finished "The Pragmatic Programmer" and "Dune".</p>
-                    </div>
-
-                    <div class="hobby">
-                        <h3>Hiking</h3>
-                        <p>Love exploring nature trails and challenging myself with longer hikes. There's something peaceful about disconnecting from technology and connecting with nature.</p>
-                    </div>
-
-                    <div class="hobby">
-                        <h3>Cooking</h3>
-                        <p>Experimenting in the kitchen, especially with Asian fusion dishes. Cooking is like programming - following recipes, debugging flavors, and creating something meaningful.</p>
-                    </div>
-                </section>
-
-                <!-- Creative Projects -->
-                <section class="creative-section">
-                    <h2>Creative Projects</h2>
-                    
-                    <div class="project">
-                        <h3>Music & Code</h3>
-                        <p>Working on a web app that generates chord progressions based on mood inputs. Combining my love for music theory with programming.</p>
-                    </div>
-
-                    <div class="project">
-                        <h3>Practice Tracker</h3>
-                        <p>Built a simple app to track my daily guitar practice sessions and log progress. It helps me stay consistent and motivated.</p>
-                    </div>
-                </section>
             </div>
 
             <!-- Blog Content -->
@@ -290,6 +309,17 @@
         </main>
 
         <footer class="footer">
+            <div class="contact-icons">
+                <a href="mailto:jchhay@uwaterloo.ca" title="Email">
+                    <i class="fa fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/justin-chhay" title="LinkedIn">
+                    <i class="fa fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/justin-chhay" title="GitHub">
+                    <i class="fa fa-github"></i>
+                </a>
+            </div>
             <p>&copy; 2025 Justin Chhay. Credit to @lei_qii for art</p>
         </footer>
     </div>
@@ -306,4 +336,4 @@
 
     <script src="script.js"></script>
 </body>
-</
+</html>
