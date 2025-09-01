@@ -9,6 +9,9 @@ document.addEventListener("DOMContentLoaded", function () {
   // Initialize profile image rotation
   initializeImageRotation();
 
+  // Initialize smooth scrolling for anchor links
+  initializeSmoothScrolling();
+
   console.log("Portfolio website loaded successfully!");
 });
 
@@ -95,6 +98,26 @@ function initializeBackToTop() {
     window.scrollTo({
       top: 0,
       behavior: "smooth",
+    });
+  });
+}
+
+// Smooth Scrolling for Anchor Links
+function initializeSmoothScrolling() {
+  // Add smooth scrolling to all anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      
+      const targetId = this.getAttribute('href').substring(1);
+      const targetElement = document.getElementById(targetId);
+      
+      if (targetElement) {
+        targetElement.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
     });
   });
 }

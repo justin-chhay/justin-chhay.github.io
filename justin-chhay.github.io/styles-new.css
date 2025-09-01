@@ -1296,8 +1296,23 @@ body.dark-mode .floating-btn:hover {
   color: #37352f;
 }
 
+.post-content img {
+  max-width: 100%;
+  height: auto;
+  margin: 24px 0;
+  border-radius: 8px;
+  border: 1px solid #e9e9e7;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+
 body.dark-mode .post-content code {
   color: #e9e9e7;
+}
+
+body.dark-mode .post-content img {
+  border-color: #3f3f3f;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 /* Dark mode blog styles */
