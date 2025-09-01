@@ -9,14 +9,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#home" class="nav-link">Home</a>
-            <a href="#music" class="nav-link">Music</a>
-            <a href="#blog" class="nav-link">Blog</a>
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="music.html" class="nav-link">Music</a>
+            <a href="blog.html" class="nav-link">Blog</a>
             <a href="./assets/JustinChhay_Resume.pdf" class="nav-link" target="_blank">Resume</a>
         </div>
     </nav>
@@ -26,7 +27,7 @@
         <!-- Main Content -->
         <main class="main-content">
             <!-- Home Content -->
-            <div id="home-content" class="tab-content active">
+            <div class="home-content">
                 <!-- Profile Section -->
                 <div class="profile">
                     <div class="profile-image">
@@ -41,8 +42,7 @@
                     <class class="description">
                         <b>Hey!</b> Thanks for stopping by :D My name is Justin Chhay and I'm currently a <span class="highlight">fourth-year Computer Engineering student</span>
                         at the <a href="https://uwaterloo.ca/engineering/"><span class="highlight-blue">University of Waterloo</span></a>.
-                        I'm passionate about building software that people love and can rely on, which is why I'm excited to be interning at
-                        Wealthsimple this fall as a Software Engineer Intern, working on a product my family and friends use.
+                        I'm passionate about building software that people love and can rely on, through my experiences working within the fintech and digital entertainment industries!
                         <br>
 
                         I'm looking to dive deeper into distributed systems, low-level languages, and cloud computing through my studies and future work.
@@ -261,50 +261,33 @@
                     </div>
                 </section>
 
+                <!-- Recent Posts -->
+                <section class="recent-posts">
+                    <h2>Recent Posts</h2>
+                    <div class="recent-posts-list">
+                        <div class="recent-post-item">
+                            <div class="post-date">2025-08-27</div>
+                            <h3><a href="posts/post1_budgetingMyLife.html">Budgeting My Life</a></h3>
+                            <p>How I've learned to budget my expenses, save, and invest throughout university.</p>
+                        </div>
+                    </div>
+                    <div class="view-all-posts">
+                        <a href="blog.html" class="nav-link">View all posts →</a>
+                    </div>
+                </section>
+
                 <!-- Contact -->
                 <section class="contact">
                     <h2>Contact</h2>
                     <div class="contact-info">
-                        <p>I'm reachable at <a href="mailto:justinschhay@gmail.com">justinschhay@gmail.com</a>
+                        <p>I'm reachable at <span class="highlight-green"><a href="mailto:justinschhay@gmail.com">justinschhay@gmail.com</a></span>
                             as well as any of my socials below!
                         </p>
-                        <p><strong>Email:</strong> justinschhay@gmail.com</p>
-                        <p><strong>LinkedIn:</strong> linkedin.com/in/justin-chhay</p>
-                        <p><strong>GitHub:</strong> github.com/justin-chhay</p>
+                        <p><strong>Email:</strong> <a href="mailto:justinschhay@gmail.com">justinschhay@gmail.com</a></p>
+                        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/justin-chhay/" target="_blank">linkedin.com/in/justin-chhay</a></p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/justin-chhay" target="_blank">github.com/justin-chhay</a></p>
                     </div>
                 </section>
-            </div>
-
-            <!-- Music Content -->
-            <div id="music-content" class="tab-content">
-                <div class="page-header">
-                    <h1># Music</h1>
-                    <p>I like guitar :D I want to get better at improvisation</p>
-                </div>
-                <!-- Guitar Progress -->
-                <div class="guitar-progress">
-                    <h2>Guitar videos here
-                </div>
-
-
-
-            </div>
-
-            <!-- Blog Content -->
-            <div id="blog-content" class="tab-content">
-                <div class="page-header">
-                    <h1># Justin's Blog</h1>
-                    <p>My thoughts on development, technology, and life</p>
-                </div>
-
-                <!-- Blog Posts List -->
-                <div class="blog-list">
-                    <div class="blog-post-item">
-                        <div class="post-date">2025-08-27</div>
-                        <h3><a href="posts/post1_budgetingMyLife.html">Budgeting My Life</a></h3>
-                        <p>How I've learned to budget my expenses, save, and invest throughout university.</p>
-                    </div>
-                </div>
             </div>
         </main>
 

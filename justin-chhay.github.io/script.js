@@ -6,9 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
   // Initialize back to top button
   initializeBackToTop();
 
-  // Initialize tab navigation
-  initializeTabNavigation();
-
   // Initialize profile image rotation
   initializeImageRotation();
 
@@ -51,52 +48,6 @@ function toggleJobDescription(jobElement) {
     jobElement.classList.remove("expanded");
   } else {
     jobElement.classList.add("expanded");
-  }
-}
-
-// Tab Navigation
-function initializeTabNavigation() {
-  const navLinks = document.querySelectorAll(".nav-link");
-  const tabContents = document.querySelectorAll(".tab-content");
-
-  // Set initial active states
-  setActiveTab("home");
-
-  navLinks.forEach((link) => {
-    link.addEventListener("click", function (e) {
-      const href = this.getAttribute("href");
-
-      // Handle tab navigation (skip resume link)
-      if (href.startsWith("#")) {
-        e.preventDefault();
-        const tabName = href.substring(1); // Remove the #
-        setActiveTab(tabName);
-      }
-      // Resume link will handle normally (external PDF)
-    });
-  });
-
-  function setActiveTab(activeTabName) {
-    // Update nav links
-    navLinks.forEach((link) => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === "#" + activeTabName) {
-        link.classList.add("active");
-      }
-    });
-
-    // Update tab content
-    tabContents.forEach((content) => {
-      content.classList.remove("active");
-    });
-
-    const activeContent = document.getElementById(activeTabName + "-content");
-    if (activeContent) {
-      activeContent.classList.add("active");
-    }
-
-    // Scroll to top when switching tabs
-    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 }
 

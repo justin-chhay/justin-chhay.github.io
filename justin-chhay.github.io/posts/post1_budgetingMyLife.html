@@ -16,7 +16,7 @@
             <a href="../index.html" class="nav-link">Home</a>
             <a href="../music.html" class="nav-link">Music</a>
             <a href="../blog.html" class="nav-link">Blog</a>
-            <a href="../resume.pdf" class="nav-link" target="_blank">Resume</a>
+            <a href="../assets/JustinChhay_Resume.pdf" class="nav-link" target="_blank">Resume</a>
         </div>
     </nav>
 
@@ -41,10 +41,19 @@
                 </header>
 
                 <div class="post-content">
-                    <p>As React applications grow in complexity, maintaining a clean, scalable architecture becomes crucial for long-term success. In this post, I'll share some best practices I've learned for building React applications that can scale with your team and business needs.</p>
+                    <p>Finances and budgeting can be tricky to navigate, especially as a college student with an unstable income and
+                        OSAP loans. In my case especially given how I swap in between work and study terms my expenses and priorities
+                        can change drastically so I adjust my approach accordingly. Over the years I've found a couple of key concepts 
+                        I try to live by to keep my finances in check.
+                    </p>
 
-                    <h2>1. Project Structure</h2>
-                    <p>A well-organized project structure is the foundation of a scalable React application. Here's a structure that has worked well for me:</p>
+                    <h2>1. Principles I live by</h2>
+
+                    <h3>Do I really need it?</h3>
+                    <p>Before buying something I usually</p>
+
+                    <h3>Work hard, play hard.</h3>
+                    <p>Invest in yourself. While</p>
 
                     <pre><code>src/
   components/
@@ -61,45 +70,27 @@
   store/          # State management
   types/          # TypeScript types</code></pre>
 
-                    <h2>2. Component Design Principles</h2>
-                    <p>When building components, I follow these principles:</p>
-
-                    <h3>Single Responsibility</h3>
-                    <p>Each component should have one clear responsibility. If a component is doing too much, consider breaking it down into smaller components.</p>
-
-                    <h3>Composition over Inheritance</h3>
-                    <p>React's component composition model is powerful. Use it to create flexible, reusable components.</p>
-
-                    <h2>3. State Management</h2>
-                    <p>For state management, consider the complexity of your application:</p>
-                    <ul>
-                        <li><strong>Local State:</strong> Use useState for simple component state</li>
-                        <li><strong>Context:</strong> Great for theme, auth, and other app-wide state</li>
-                        <li><strong>Redux/Zustand:</strong> For complex global state management</li>
-                    </ul>
-
-                    <h2>4. Performance Optimization</h2>
-                    <p>As your app grows, performance becomes critical:</p>
-                    <ul>
-                        <li>Use React.memo for expensive components</li>
-                        <li>Implement code splitting with React.lazy</li>
-                        <li>Optimize bundle size with proper tree shaking</li>
-                        <li>Use performance profiling tools</li>
-                    </ul>
-
-                    <h2>5. Testing Strategy</h2>
-                    <p>A solid testing strategy is essential for scalable applications:</p>
-                    <ul>
-                        <li>Unit tests for utility functions and hooks</li>
-                        <li>Component tests with React Testing Library</li>
-                        <li>Integration tests for critical user flows</li>
-                        <li>End-to-end tests for key features</li>
-                    </ul>
+                    <h2>2. My Budgeting Approach with Expenses</h2>
+                    <p>As I mentioned before, my expenses and priorities can change drastically based on whether I am studying in Waterloo
+                        or working (my past few coop terms have been in Toronto). I'm fortunate enough to have food and to be able to live with
+                        my parents during work terms, so when on a study term I am more frugal as I need to cover rent, food and tuition fees.
+                        As a general rule of thumb I try to follow the 50/30/20 rule but adjust it based on my situation. Earlier on when I started
+                        budgeting I used to keep most of my coop earnings in a savings account, but I really try to embrace the concept of letting your money
+                        work for you. I have a <a href="https://www.wealthsimple.com/en-ca/learn/emergency-funds#what_s_an_emergency_fund">
+                        <span class="highlight-blue">rainy days account</span></a> for emergencies but I also invest the rest in ETFs, but I know there are alternatives as well like
+                        managed portfolios or GICs. Anything really is better than nothing (inaction is the enemy!)
+                    </p>
+                    <h5>Here is a chart of how I budget using the 50/30/20 rule:</h5>
+                    <img src="../assets/post1_budgetingChart.png" alt="Budgeting Chart">
+                    <p>You can also try to take advantage of cashback and points programs to maximize your returns on spendings, or even target no-fee accounts/cards as well.</p>
 
                     <h2>Conclusion</h2>
-                    <p>Building scalable React applications requires careful planning and adherence to best practices. Focus on clean architecture, proper state management, and good testing practices. Remember, the goal is to build applications that can grow with your needs while maintaining code quality and developer experience.</p>
-
-                    <p>What are your favorite patterns for building scalable React apps? I'd love to hear your thoughts and experiences.</p>
+                     <p>My main takeaway is that managing finances can get confusing and stressful. However by setting a budget, regular investing and concious spending
+                        you can better manage your money and feel less bad for spending money on what matters most to you! In the coming month I'll be helping build the
+                        Wealthsimple app which really excites me being a long-time user <s>ever since they
+                        started doing those free food promos on campus in first year</s> as my family and friends use it to invest too 😁🍁 so I'm looking forward to
+                        building up my tech but also finance lingo and knowledge in the next 4 months!
+                    </p>
                 </div>
             </article>
         </main>

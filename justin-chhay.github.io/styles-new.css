@@ -29,7 +29,7 @@ body::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url("assets/cityscape-day.png");
+  background-image: url("assets/bg.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -217,7 +217,7 @@ body.dark-mode .nav-link.active {
 
 /* Profile Section */
 .profile {
-  margin-bottom: 64px;
+  margin-bottom: 28px;
   text-align: left;
 }
 
@@ -282,11 +282,19 @@ body.dark-mode .nav-link.active {
   margin: 0;
 }
 
+.music-description {
+  font-size: 16px;
+  color: #6f6f6f;
+  line-height: 1.6;
+  max-width: 580px;
+  margin: 0;
+  margin-bottom: 12px;
+}
+
 /* Sections */
 section {
-  margin-bottom: 48px;
   position: relative;
-  padding-bottom: 32px;
+  padding-bottom: 28px;
 }
 
 section:not(:last-child)::after {
@@ -504,11 +512,12 @@ section h2::before {
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 32px;
+  gap: 24px;
 }
 
 .project-item {
-  padding: 24px 0;
+  padding-top: 8px;
+  padding-bottom: 16px;
   border-bottom: 1px solid #f1f1ef;
   position: relative;
 }
@@ -521,7 +530,7 @@ section h2::before {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  margin-bottom: 16px;
+  margin-bottom: 8px;
   gap: 12px;
 }
 
@@ -625,6 +634,108 @@ section h2::before {
   font-weight: 500;
 }
 
+/* Recent Posts */
+.recent-posts-list {
+  margin-bottom: 16px;
+}
+
+.recent-post-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f1ef;
+}
+
+.recent-post-item:last-child {
+  border-bottom: none;
+}
+
+.recent-post-item .post-date {
+  color: #9b9a97;
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+
+.recent-post-item h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.recent-post-item h3 a {
+  color: #37352f;
+  text-decoration: underline;
+  text-decoration-color: rgba(55, 53, 47, 0.3);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: all 0.15s ease;
+}
+
+.recent-post-item h3 a:hover {
+  text-decoration-color: rgba(55, 53, 47, 0.6);
+}
+
+.recent-post-item p {
+  margin: 0;
+  color: #6f6f6f;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.view-all-posts {
+  text-align: right;
+  margin-top: 12px;
+}
+
+.view-all-posts a {
+  color: #6f6f6f;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(111, 111, 111, 0.4);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: all 0.15s ease;
+}
+
+.view-all-posts a:hover {
+  color: #37352f;
+  text-decoration-color: rgba(55, 53, 47, 0.6);
+}
+
+/* Music Section */
+.music-item {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #f1f1ef;
+}
+
+.music-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.music-item h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #37352f;
+  margin-bottom: 1rem;
+}
+
+.music-item iframe {
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.music-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.music-info .tech-tag {
+  font-size: 12px;
+}
+
 /* Footer */
 .footer {
   margin-top: 64px;
@@ -719,10 +830,10 @@ body.dark-mode {
 
 /* Dark mode background image */
 body.dark-mode::before {
-  background-image: url("assets/cityscape-night.png");
+  background-image: url("assets/bg.png");
   opacity: 0.25;
   /* Fallback gradient if image doesn't load */
-  background-color: #2a2a2a;
+  background-color: #545353;
 }
 
 /* Dark mode overlay */
@@ -733,7 +844,7 @@ body.dark-mode::after {
 body.dark-mode .container {
   background: #1a1a1a;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-  border-color: #3f3f3f;
+  border-color: #6c6c6c;
 }
 
 body.dark-mode .navbar {
@@ -990,6 +1101,45 @@ body.dark-mode .contact-info strong {
   color: #e9e9e7;
 }
 
+body.dark-mode .recent-post-item {
+  border-bottom-color: #2f2f2f;
+}
+
+body.dark-mode .recent-post-item .post-date {
+  color: #6f6f6f;
+}
+
+body.dark-mode .recent-post-item h3 a {
+  color: #e9e9e7;
+  text-decoration-color: rgba(233, 233, 231, 0.3);
+}
+
+body.dark-mode .recent-post-item h3 a:hover {
+  text-decoration-color: rgba(233, 233, 231, 0.6);
+}
+
+body.dark-mode .recent-post-item p {
+  color: #9b9a97;
+}
+
+body.dark-mode .view-all-posts a {
+  color: #9b9a97;
+  text-decoration-color: rgba(155, 154, 151, 0.4);
+}
+
+body.dark-mode .view-all-posts a:hover {
+  color: #e9e9e7;
+  text-decoration-color: rgba(233, 233, 231, 0.6);
+}
+
+body.dark-mode .music-item {
+  border-bottom-color: #2f2f2f;
+}
+
+body.dark-mode .music-item h3 {
+  color: #e9e9e7;
+}
+
 body.dark-mode .floating-btn {
   background: #2f2f2f;
   border-color: #3f3f3f;
@@ -1005,7 +1155,7 @@ body.dark-mode .floating-btn:hover {
 
 /* Blog Posts Styling */
 .blog-list {
-  margin-top: 32px;
+  margin-top: 16px;
 }
 
 .blog-post-item {
@@ -1146,6 +1296,10 @@ body.dark-mode .floating-btn:hover {
   color: #37352f;
 }
 
+body.dark-mode .post-content code {
+  color: #e9e9e7;
+}
+
 /* Dark mode blog styles */
 body.dark-mode .blog-post-item {
   border-bottom-color: #2f2f2f;
@@ -1186,7 +1340,7 @@ body.dark-mode .back-link a:hover {
 
 /* Music Page Specific Styles */
 .page-header {
-  margin-bottom: 48px;
+  margin-bottom: 24px;
   text-align: left;
 }
 

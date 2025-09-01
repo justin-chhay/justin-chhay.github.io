@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Justin Chhay</title>
+    <link rel="stylesheet" href="styles-new.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="music.html" class="nav-link">Music</a>
+            <a href="blog.html" class="nav-link active">Blog</a>
+            <a href="./assets/JustinChhay_Resume.pdf" class="nav-link" target="_blank">Resume</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Blog Content -->
+            <div class="page-header">
+                <h1># Justin's Blog</h1>
+                <p>My thoughts on development, technology, and life</p>
+            </div>
+
+            <!-- Blog Posts List -->
+            <div class="blog-list">
+                <div class="blog-post-item">
+                    <div class="post-date">2025-08-27</div>
+                    <h3><a href="posts/post1_budgetingMyLife.html">Budgeting My Life</a></h3>
+                    <p>How I've learned to budget my expenses, save, and invest throughout university.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="contact-icons">
+                <a href="mailto:jchhay@uwaterloo.ca" title="Email">
+                    <i class="fa fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/justin-chhay" title="LinkedIn">
+                    <i class="fa fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/justin-chhay" title="GitHub">
+                    <i class="fa fa-github"></i>
+                </a>
+            </div>
+            <p>&copy; 2025 Justin Chhay. Credit to @lei_qii for art</p>
+        </footer>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <button id="darkModeToggle" class="floating-btn dark-mode-btn" title="Toggle Dark Mode">
+            🌙
+        </button>
+        <button id="backToTop" class="floating-btn back-to-top-btn" title="Back to Top">
+            ↑
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
