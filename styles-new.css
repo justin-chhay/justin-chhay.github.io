@@ -29,7 +29,7 @@ body::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url("assets/bg.png");
+  background-image: url("assets/bg1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -252,6 +252,16 @@ body.dark-mode .nav-link.active {
   left: 0;
   opacity: 0;
   transition: opacity 1s ease-in-out;
+  /* Smooth image scaling to reduce pixelation */
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: smooth;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  /* Additional smoothing properties */
+  -webkit-filter: blur(0);
+  filter: blur(0);
 }
 
 .image-placeholder img.active {
@@ -830,7 +840,7 @@ body.dark-mode {
 
 /* Dark mode background image */
 body.dark-mode::before {
-  background-image: url("assets/bg.png");
+  background-image: url("assets/bg1.png");
   opacity: 0.25;
   /* Fallback gradient if image doesn't load */
   background-color: #545353;
